@@ -1,0 +1,3 @@
+# only what the deploy job needs
+from="10.20.0.5",command="/usr/local/bin/deploy.sh",no-port-forwarding,no-agent-forwarding,no-pty ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIA5u/zemsFtTGHMB+0HYKqdpVr8idUOKnuTaaA3VwRA+ deploy@ci
+from="10.20.0.6" ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHfE28jwZdgFhKDwwXTNpAg8HNE+RnVXU/RNmy/8coAAnQRzvd80DyTiK5oqmwTy5gDep7VJV3fx6rzgy37cGy0= bob@laptop
